@@ -6,7 +6,7 @@
 
 ## 0.9 的比例和动作
 
-[同机位对照](../../evidence/听见回风镇.html#change)里可以拖动分隔线，检查冬装里的上身、坐下后的膝盖和举杯孩子的手。[实测记录](../../evidence/验收/0.9/README.md)保留了参照来源、尺寸和手臂采样结果。
+人物动作检查覆盖站姿、坐姿和传递票据。测量脚本见 [measure_cast.py](measure_cast.py)，可检查上肢长度与坐姿比例。
 
 - [figure.gd](../../world/people/figure.gd) 的 CRANIUM 给 26 张脸分别指定头宽、高度和进深。身体和头部共用头骨关节，头发、帽子和下颌随关节移动。用 [measure_cast.py](measure_cast.py) 重算中性头身比前，需要本机已准备好的角色基础网格。旧冬装对照表还需要当时保留的两个版本的测量缓存。
 - [winter_fit.py](winter_fit.py) 参与生成 10 套街头和 6 套车厢服装。衣袖宽度、胸廓和腰身分别处理。修改共用参数后应重建两组服装。接待厅三人的独立版型见 [admit_cloth.py](admit_cloth.py)。
@@ -74,7 +74,7 @@ $godot = '.\.work\engine\Godot_v4.6.3-stable_win64_console.exe'
 & $godot --path . --audio-driver Dummy --script res://tests/admit_people.gd -- verify
 ~~~
 
-在工程根目录运行上面的检查，原始日志放在 `.work/logs`。动作检查使用隔离人物，光照与正常场景有差异。玩家看到的镜头以[配音短片](../../evidence/EXTREMUM-听见回风镇.mp4)和[新版对照页](../../evidence/听见回风镇.html)为准。
+在工程根目录运行上面的检查，日志写入本地的 .work/logs。动作检查使用隔离人物，光照与正常场景有差异。
 
 [people_lens.gd](../../tests/people_lens.gd) 从当值人员附近取景，记录每处鞋底参考点与地面的距离，另给出北站近景和全镇视角的帧时。测试画面保存为 evidence/people_*.png，不读取玩家进度。
 

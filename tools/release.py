@@ -48,8 +48,18 @@ def game_edition(version):
         file.seek(-4, 2)
         if file.read() != b"GDPC":
             raise ValueError("Expected an embedded Godot package")
-    members = [exe, APP / "游玩说明.txt"] + [APP / "licenses" / text for text in CREDITS]
-    return archive(BUILD / f"极点-{version}-Windows-x64.zip",
+    (APP / "licenses").mkdir(exist_ok=True)
+    (APP / "游玩说明.txt").write_bytes((ROOT / "PLAYING.txt").read_bytes())
+    (APP / "override.cfg").write_bytes(
+        b'[application]\nconfig/custom_user_dir_name="EXTREMUM-Play17-Review"\n'
+    )
+    for filename in CREDITS:
+        (APP / "licenses" / filename).write_bytes((ROOT / "licenses" / filename).read_bytes())
+    members = [exe, APP / "override.cfg", APP / "游玩说明.txt"] + [APP / "licenses" / text for text in CREDITS]
+    checks = "".join(f"{digest(p)}  {p.relative_to(APP).as_posix()}\n" for p in members)
+    (APP / "SHA256SUMS.txt").write_bytes(checks.encode("utf-8"))
+    members.append(APP / "SHA256SUMS.txt")
+    return archive(BUILD / f"EXTREMUM-v{version}-Windows-x64.zip",
                    {p.relative_to(BUILD).as_posix(): p for p in members})
 
 
@@ -83,18 +93,18 @@ def soundtrack():
     entries[folder + "licenses/乐器采样.txt"] = ("\r\n".join(credits) + "\r\n").encode("utf-8-sig")
     entries[folder + "北站来信.m3u8"] = ("\n".join(playlist) + "\n").encode("utf-8")
     entries[folder + "原声与故事.txt"] = ("\r\n".join(text) + "\r\n").encode("utf-8-sig")
-    return archive(BUILD / "极点-原声带.zip", entries)
+    return archive(BUILD / "EXTREMUM-Soundtrack.zip", entries)
 
 
 if __name__ == "__main__":
-    version = re.search(r'config/version="(\d+\.\d+)\.', (ROOT / "project.godot").read_text("utf-8")).group(1)
+    version = re.search(r'config/version="(\d+\.\d+\.\d+)"', (ROOT / "project.godot").read_text("utf-8")).group(1)
     report = [game_edition(version)]
     if '--game-only' not in sys.argv:
         report.append(soundtrack())
     exe = APP / "EXTREMUM.exe"
     checks = [f'{item["sha256"]}  {item["file"]}' for item in report]
     checks.append(f"{digest(exe)}  EXTREMUM/EXTREMUM.exe")
-    movie = BUILD / "极点-剧情PV.mp4"
+    movie = BUILD / "EXTREMUM-Prologue.mp4"
     for file in [movie,BUILD/f"极点-{version}-文案册.html",BUILD/f"极点-{version}-文案册.zip"]:
         if file.exists():
             checks.append(f"{digest(file)}  {file.name}")

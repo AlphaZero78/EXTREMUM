@@ -1,6 +1,6 @@
 # 《极点》序章制作记录
 
-[独立影片](../../build/极点-剧情PV.mp4)全长 112 秒。第 1 到第 3 年的具体入城家庭由玩家的战役决定，影片讲的是更早的十八年。镜头从农田移向正在变暗的太阳，跟着第一批居民下井，再回到替他们剪票的北站。交接页写着「回风镇，一百零八人」。年龄和身份取自游戏第一天的花名册，按 36 户排到第 108 号。末句由站长带路去东井。
+[独立影片](https://github.com/AlphaZero78/EXTREMUM/releases/download/v0.17.0/EXTREMUM-Prologue.mp4)全长 112 秒。第 1 到第 3 年的具体入城家庭由玩家的战役决定，影片讲的是更早的十八年。镜头从农田移向正在变暗的太阳，跟着第一批居民下井，再回到替他们剪票的北站。交接页写着「回风镇，一百零八人」。年龄和身份取自游戏第一天的花名册，按 36 户排到第 108 号。末句由站长带路去东井。
 
 ## 镜头
 
@@ -47,4 +47,4 @@ foreach ($part in 'summer','orbit','depths','ticket','rail','ledger','pump','tit
 
 重做旁白时使用 `.work/voice9/venv/Scripts/python.exe` 依次运行 `tools/voice/prologue.py`、`tools/voice/prologue.py --take 2 sun shafts shelters tickets lists grid mayor water town waiting` 和 `tools/voice/prologue_mix.py`。播放器使用已定稿的文件，重新合成的语气和时长可能变化。
 
-[实机教学录像](../../evidence/EXTREMUM-风从河面吹来.mp4)使用另一条录制流程。从项目根目录运行 `tools/city_film.ps1 -Weather`。录像只给游戏视口发指令，桌面鼠标保持可用。
+实机教学录像使用另一条录制流程。从项目根目录运行 `tools/city_film.ps1 -Weather`。录像只给游戏视口发指令，桌面鼠标保持可用。
