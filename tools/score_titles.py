@@ -1,0 +1,23 @@
+"""Track order used by the game album, metadata and playlist."""
+TITLES = {
+    "station": "北站亮灯",
+    "valley": "南坡有麦",
+    "light": "灯火次第",
+    "valley2": "修表铺",
+    "winter": "午夜换班",
+    "farewell": "请勿倚门",
+    "edict": "退回的车票",
+    "cup": "第五格水票",
+    "council": "第九张选票",
+    "explore": "山口之外",
+    "valley3": "向阳坡以北",
+    "winter2": "谷底积寒",
+    "forge": "换热站投产",
+    "treaty": "共同签署",
+    "march": "点名之后",
+    "winter3": "风向变了",
+    "lost": "没有回信",
+    "pole": "极点",
+    "thaw": "那列车把夏天带回来",
+    "overture": "名册的最后一页",
+}

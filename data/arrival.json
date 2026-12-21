@@ -1,0 +1,112 @@
+{
+  "station": [
+    "末班车开走以后，我拿着花名册又点了一遍。连你我算上，镇上还剩一百零八个人。",
+    "I counted twice after the last train pulled out. Including you and me, there are a hundred and eight of us left.",
+    "Quiet, looking down the empty tracks."
+  ],
+  "key": [
+    "老镇长昨晚走了。他把钥匙留给你，叫我带你认认路。我姓钟，在这儿守了半辈子站。",
+    "We lost the mayor last night. He left you the keys and asked me to show you round. Name's Zhong. Half my life's been spent at this station.",
+    "Personal, grieving an old friend."
+  ],
+  "platform": [
+    "候车室挤得下三十六个人。剩下的昨晚都睡在站台上。你摸摸这条毯子，背面都结霜了。",
+    "We can squeeze thirty-six into the waiting room. The others slept on the platform. Feel that blanket. Frost on the underside.",
+    "Gently concerned, draw attention to the blanket."
+  ],
+  "well": [
+    "东边那口井还能打水。红棚车里有几袋面，车皮上的封条是我亲手贴的。",
+    "That well to the east still runs. There's flour in the red wagon. I sealed the doors myself.",
+    "Calm, a little warmth."
+  ],
+  "timber": [
+    "这儿原先是条街。屋架拆了，木料还好着。西头卸车时撒了煤，趁雪没盖上，叫人去收。",
+    "There used to be a street here. The timber's still sound. And there's spilt coal out west. Best gather it before the snow comes.",
+    "Practical, measured."
+  ],
+  "mill": [
+    "瞧那排破窗。机修厂的车床还在。把它修好了，往后咱们就能自己做零件了。",
+    "See those broken windows? The lathe is still in there. Get it turning, and we can make our own spare parts.",
+    "A glimmer of hope."
+  ],
+  "begin": [
+    "我去看炉子。你指一块地方，大伙儿知道该搬什么。先找水吧，桶都快见底了。",
+    "I'll see to the stove. Mark out the ground and the others will know what to bring back. Water first, I'd say. We're down to the last pail.",
+    "Handing over, brisk and friendly."
+  ],
+  "water": [
+    "听见那声响了吗？头一桶水送回来了。",
+    "Hear that? First pail of water, back at the station.",
+    "Relieved, a little smile."
+  ],
+  "planks": [
+    "木料一到，就给站台上那些人搭个住处。旧街拆了，咱们可以重新选地方。",
+    "Once the timber's in, let's get a roof over those people. You can choose the site. The old street's gone.",
+    "Plainspoken."
+  ],
+  "pipes": [
+    "候车室后头有个供热口。把管子从那儿接到新屋门边，晚上屋里就能暖和。",
+    "There's a heating main by the station. Run a pipe from there to the new house and they'll be warm tonight.",
+    "Give a practical direction."
+  ],
+  "firstheat": [
+    "新屋的暖气通了。有人把湿袜子搭在管子上了。",
+    "Heat's on in the new house. Somebody's hung a pair of wet socks on the pipe already.",
+    "Brief warm laugh, then a familiar observation."
+  ],
+  "dusk": [
+    "天快黑了。白班的人要回家了，记得给炉子留人。",
+    "Light's going. The day shift will be heading home. Keep someone on the stove.",
+    "Measured warning."
+  ],
+  "night": [
+    "站台上还有人没地方睡。风一大，毯子就挡不住了。",
+    "There are still people out on the platform. Those blankets won't keep the wind out.",
+    "Close with some worry."
+  ],
+  "safe": [
+    "我刚挨间看过了。一个也没落在外头。",
+    "I've just checked every room. Nobody's been left outside.",
+    "Understated relief."
+  ],
+  "morning": [
+    "今早我去开站门，头一回没踩着谁的铺盖。",
+    "Opened the station doors this morning. First time I haven't stepped on somebody's bedding.",
+    "Intimate, surprised by his own gratitude."
+  ],
+  "cold": [
+    "天亮了。有人咳了一宿。再冷下来之前，得想法子让大家住得暖和些。",
+    "Daylight at last. Somebody was coughing all night. We need to get them warm before it freezes again.",
+    "Deeply tired but determined."
+  ],
+  "trail": [
+    "桥那头的护路屋，昨晚有一扇窗亮了。咱们派几个人去瞧瞧吧。",
+    "A window lit up in the track keeper's hut across the bridge last night. We should send someone to look.",
+    "Uncertain, quietly hopeful."
+  ],
+  "return": [
+    "我认得他们。以前每逢礼拜天，他们就坐慢车进镇。",
+    "I know those faces. They used to take the slow train into town every Sunday.",
+    "Touched by the recognition."
+  ],
+  "repair": [
+    "先别说话。听见皮带转的声音了吗？",
+    "Hold on a moment. Can you hear that drive belt turning?",
+    "Quiet delight, leaning in to listen."
+  ],
+  "parts": [
+    "头一个零件，刚从车床上卸下来，还烫手呢。往后再坏东西，咱们有地方修了。",
+    "First piece off the lathe. Still warm in my hand. Next time something breaks, we'll know where to take it.",
+    "Linger on that detail. A soft sense of relief."
+  ],
+  "emergency": [
+    "水桶空了。让打水的人先走，别的活儿可以等等。",
+    "The pails are empty. Let the water carriers through first. The rest can wait.",
+    "Worried and direct."
+  ],
+  "stalled": [
+    "炉膛快凉透了。西边还有煤吗？",
+    "That fire's nearly out. Any coal left to the west?",
+    "Urgent but grounded."
+  ]
+}

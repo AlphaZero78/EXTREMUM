@@ -1,0 +1,168 @@
+{
+ "folder": "design",
+ "mode": "VoiceDesign",
+ "lines": [
+  {
+   "id": "quay",
+   "en": "New law! New law! One household, one draw! Families travel together!",
+   "direction": "Male. Native of London, UK. A very strong British English accent, unmistakably British vowels. Forty-two years old, deep and husky. Yelling out a law at the top of his lungs, serious, urgent, breath between calls.",
+   "seed": 31308
+  },
+  {
+   "id": "gate",
+   "en": "New law! New law! Gather round! There's news from the council!",
+   "direction": "Speak with a thick, non-rhotic English accent from Yorkshire, northern England. British man, late fifties. Loud and gravelly, with a weary cracked edge. The delivery is a distant, powerful, chesty shout, rising and falling over the words.",
+   "seed": 31507
+  },
+  {
+   "id": "town",
+   "en": "New law! New law! Listen up, all of you! Give the man a chance!",
+   "direction": "非常地道的英国伦敦本土英语，英国工人阶级的伦敦腔，四十五岁男性，粗犷沙哑饱满有磁性的嗓子，走在寒风中大声地喊出这段英文，竭尽全力高声叫喊，顿挫强烈，一口气喊完一段，再吸一口气，真实有戏剧感染力。",
+   "seed": 31706
+  },
+  {
+   "id": "street",
+   "en": "New law! New law! Orders from the council! Get them posted up!",
+   "direction": "Strong UK English accent. Lower class, northern industrial England. Middle-aged man with a huge gravelly voice, low in pitch, battle-worn, exhausted, yet bellowing angrily to people at the far end of the street. Out of breath. A serious, realistic performance.",
+   "seed": 31905
+  },
+  {
+   "id": "cry",
+   "en": "New law! New law! Step up, come closer! Read the names on the board!",
+   "direction": "A middle-aged Scottish man, unmistakably broad Scottish English. Loud hoarse rough baritone, weather-beaten voice. Shouting, furiously so, at a distant crowd, each cry goes up and breaks. Solitary, natural and urgent.",
+   "seed": 32104
+  },
+  {
+   "id": "square",
+   "en": "New law! New law! Posted at the station! Come and have a look!",
+   "direction": "Male, aged 52, strong regional British English, working class. A low, resonant, dark voice. He bellows the words out, projecting hard, breath and gravel audible between each cry. Frigid air. Not singing. Dramatic, raw, authentic.",
+   "seed": 32303
+  },
+  {
+   "id": "station",
+   "en": "Let her sleep. I'll watch the platform. She won't miss the train, I promise you.",
+   "direction": "A 59-year-old British stationmaster. Strong Lancashire accent. Weathered, low, smoky and a little hoarse. A soft-spoken man, gentle, sincere, speaking to a worried father.",
+   "seed": 32502
+  },
+  {
+   "id": "tin",
+   "en": "Dad, you said you'd wait! I've got your gloves. I left mine on the train.",
+   "direction": "Native English schoolgirl, nine years old, lively and breathless, calling out and then admitting her own mistake to her father. Thick British English. Ordinary, natural childlike voice.",
+   "seed": 32701
+  },
+  {
+   "id": "book",
+   "en": "My teacher says I can keep the book till I get back. I've got the slip, see?",
+   "direction": "Teenage girl, fifteen, British English, London accent, questioning and earnest, bright clear higher voice, an animated little smile. Realistic, intimate performance.",
+   "seed": 32900
+  },
+  {
+   "id": "patch",
+   "en": "There's a job going up at the station. Will you tell Mum? She thinks I've got nowhere to go.",
+   "direction": "A nineteen-year-old boy with a thick Northern English working-class accent. Wiry light, a little scratchy, slightly fast, awkward and earnest, speaking to an older brother.",
+   "seed": 33099
+  },
+  {
+   "id": "engine",
+   "en": "You hear that? The old girl still runs! Bring the others, quick!",
+   "direction": "A very energetic male steam train driver, 38, with a strong Liverpool accent, mid-low pitched and a little rough. He is exuberant and excited, big friendly broad smile. Raw and emotional.",
+   "seed": 33298
+  },
+  {
+   "id": "supper",
+   "en": "Take this one. It's a bit burnt round the edges, but you've not eaten all day, have you?",
+   "direction": "English woman over sixty with a strong Midlands accent, textured mature contralto, warm chesty, affectionate and gently scolding like an old friend. Natural British conversation.",
+   "seed": 33497
+  },
+  {
+   "id": "headmistress",
+   "en": "Put your things down, love. There's still a place for you here, by the radiator.",
+   "direction": "A fifty-year-old English schoolmistress, beautiful cultured non-rhotic British English, distinct low register, the odd catch in her breath. Quietly kind directive voice addressed to one pupil. No narration.",
+   "seed": 33696
+  },
+  {
+   "id": "steam",
+   "en": "I saw his name on the list yesterday. I didn't have the heart to tell him they'd stopped the trains.",
+   "direction": "Woman in her late thirties, strong Irish English with a soft lilting edge to her words. Low pitched, breathy, sober with the weight of bad news, confiding in a friend.",
+   "seed": 33895
+  },
+  {
+   "id": "porter",
+   "en": "That's all she packed. All those years. Fits in one bloody suitcase.",
+   "direction": "Forty-seven-year-old working man from Glasgow speaking in English. Very deep and gruff, a dry ragged undertone, speaking quietly with dismay, growing angry. Natural pauses.",
+   "seed": 34094
+  },
+  {
+   "id": "line",
+   "en": "Still here, are you? Give us a hand then. Lift that end when I say.",
+   "direction": "Englishman from the East End, intense Cockney accent. About thirty, dry wit, assertive and forthright, a bit nasal and clipped. A tired working man's voice.",
+   "seed": 34293
+  },
+  {
+   "id": "secretary",
+   "en": "That's your name there, isn't it? Sign here. I'll send the other copy over in the morning.",
+   "direction": "Well-spoken young adult male, early thirties, articulate and personable. A distinctive educated British English accent, light tenor voice, quick, restrained, helping a neighbour in a hurry.",
+   "seed": 34492
+  },
+  {
+   "id": "medic",
+   "en": "Come and sit by me. Give me your hands. Good. Now tell me how long you've been out there.",
+   "direction": "Woman, thirty-three, with a recognisably British accent from Leeds. A soft, low reassuring quality, concern and warmth. Natural and serious as she speaks to a patient.",
+   "seed": 34691
+  },
+  {
+   "id": "mother",
+   "en": "It's the flat upstairs. They've been shifting the beds since six. They thought they'd be going today.",
+   "direction": "A mother in her thirties. Very British working class accent from Manchester. Soft speaking voice, somewhat husky and tired, just holding back the tears as she talks to a neighbour.",
+   "seed": 34890
+  },
+  {
+   "id": "union",
+   "en": "All settlements are now at capacity. No further applications for admission will be accepted.",
+   "direction": "A female British public service announcer in her forties with a low composed contralto and immaculate traditional British received pronunciation. Cool, grave, official and measured, suppressing her own feelings. Clear, dry studio.",
+   "seed": 35089
+  },
+  {
+   "id": "steel",
+   "en": "If you can see the station lamps, we'll stop. If they're out... there's nothing I can do.",
+   "direction": "Well-spoken British man of forty-five, deep bass voice, educated measured British English. Authoritative and firm, worry in his voice. He lays down the rule reluctantly and apologetically.",
+   "seed": 35288
+  },
+  {
+   "id": "senior",
+   "en": "That was my first posting, you know. I could still read the dials without my glasses then.",
+   "direction": "Elderly Englishman, sixty-nine, with a genteel British accent and a quavering grain to his voice. He is amused by a memory. A rueful smile, conversational, quietly intimate.",
+   "seed": 35487
+  },
+  {
+   "id": "post",
+   "en": "There's a letter for you. I know you said not to wake you... I thought you'd want this one.",
+   "direction": "Twenty-eight year old English woman, south London accent. Sincere and slightly breathy, fresh lower range with a warm smile and excitement. Slightly hushed, to a friend.",
+   "seed": 35686
+  },
+  {
+   "id": "spanner",
+   "en": "Be careful! Stand back! Can't you see that whole side's coming down?",
+   "direction": "Male, British English, fifty, gruff voice, intense, loud, forceful, urgent shouting across a noisy yard. Real alarm in his voice.",
+   "seed": 35885
+  },
+  {
+   "id": "alarm",
+   "en": "Get those lights on! The train's coming! Go on, wake them up!",
+   "direction": "A working class British woman, thirties. Intense, gritty and commanding. Yells forcefully at the top of her lungs in a noisy railway yard to give urgent orders. No background.",
+   "seed": 36084
+  },
+  {
+   "id": "miller",
+   "en": "There were forty of us in here last winter. There's me and one other left.",
+   "direction": "A fifty-four-year-old working woman in Britain, a weathered, unusually low and smoky, husky voice edged with exhaustion. Sounds like an old friend. Resigned and matter-of-fact.",
+   "seed": 36283
+  },
+  {
+   "id": "storage",
+   "en": "You picked a fine time to come back. I saved your mug. It's in the drawer.",
+   "direction": "A middle aged man in his late forties with a scuffed and gravelly Northern Irish voice. Speaks English with warm dark humour, a slight chuckle of relief, close and intimate.",
+   "seed": 36482
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极点 · 回风镇实机导览</title>
+<style>
+:root{color-scheme:dark;--dark:#10131b;--line:#45454b;--rust:#b77f51;--gold:#f2c387;--text:#e8e8e6;--stone:#b9c5d3;--cold:#a9d4f1}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 20% 0%,#232b38,transparent 55%),#101219;color:var(--text);font:16px/1.75 "Noto Sans SC","Microsoft YaHei",sans-serif}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cold);outline-offset:2px}
+:where(h1,h2,h3){font:600 24px/1.4 "Noto Serif SC","Source Han Serif SC","Songti SC",SimSun,serif;letter-spacing:.04em;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.container{width:min(1480px,95.5vw);margin:0 auto;padding:26px 4px 60px}
+header{display:flex;gap:24px;align-items:center;margin:0 0 24px;padding:12px 0 18px;border-top:3px double #9f7657;border-bottom:1px solid #65616a}
+h1{font-size:clamp(30px,3.4vw,54px);letter-spacing:.12em;color:#f4e7d6}
+.tag{font-size:18px;letter-spacing:.13em}.sub{display:block;font:14px/1.7 "Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:.04em;color:var(--stone)}
+header nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin-left:auto;font-size:15px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,26.3%);align-items:start;gap:22px}
+.film{background:#08090b;border:1px solid #666572;box-shadow:0 15px 36px #08090c4a;padding:4px;position:relative}
+.film:before,.film:after{content:"";position:absolute;width:16%;height:2px;background:#cd955c;z-index:1}
+.film:before{top:-1px;left:-1px}.film:after{bottom:-1px;right:-1px}
+video{margin:0;display:block;width:100%;aspect-ratio:16/9;background:#050609;object-fit:contain}
+.timeline{margin-top:14px;display:flex;align-items:center;gap:14px}
+#mark{font-size:15px;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ticks{display:flex;align-items:center;gap:3px;flex:1;height:23px}
+.ticks button{flex:1;padding:9px 0;border:0;background:linear-gradient(#515761,#515761) center no-repeat;background-size:100% 3px}
+.ticks button.past{background-image:linear-gradient(#af7443,#af7443)}
+.ticks button.here,.ticks button:hover{background-image:linear-gradient(var(--gold),var(--gold));background-size:100% 6px}
+.change{color:var(--stone);border:1px solid #595c63;border-radius:2px;padding:3px 11px;min-width:80px}
+.change:hover{color:var(--gold);border-color:var(--rust)}button:disabled{opacity:.35;cursor:default}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,25%);align-items:start;gap:32px;margin:22px 3px 0}
+.detail h2{font-size:clamp(24px,1.9vw,31px);color:#f1eee7}
+.detail p{margin:.5rem 0;color:#d7dce4}
+p#aside{color:var(--cold);border-left:2px solid #74624e;padding-left:14px;margin-top:15px}
+figure{margin:3px 0 0}figure a{display:block}figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid #746451;box-shadow:0 6px 14px #090a0d66}
+#open{display:block;margin-top:8px;font-size:14px;text-align:center}
+aside{border:1px solid #494e57;background:#141820ba;box-shadow:0 8px 38px #0002}
+.heading{background:linear-gradient(105deg,#34333a 0%,#20222a 80%);color:#f4e4d2;padding:13px 17px 11px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #8c745e}
+.heading h2{font-size:19px}.heading span{color:var(--stone);font-size:14px}
+.group{font-size:13px;color:var(--gold);letter-spacing:.1em;background:#1e232c;border-bottom:1px solid #43444a;padding:7px 15px}
+#parts button{display:grid;width:100%;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;line-height:1.4;min-height:47px;text-align:left;font-size:15px;color:#dadde5;padding:11px 12px;border-bottom:1px solid #30343b;position:relative}
+#parts button:last-child{border-bottom:0}#parts button span:first-child{font:14px/1.4 Consolas,monospace;color:#9baaba}
+#parts button[aria-current=true],#parts button:hover{background:linear-gradient(102deg,#493828,#212027);color:#ffe6c8}
+#parts button[aria-current=true] span:first-child{color:var(--gold)}
+#parts button[aria-current=true]:before{content:"";position:absolute;top:4px;bottom:4px;left:0;width:3px;background:var(--gold)}
+footer{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:start;border-top:1px solid #585657;margin-top:30px;padding-top:18px;color:var(--stone);font-size:14px}
+footer p{margin:0;max-width:76ch}footer nav{display:flex;flex-wrap:wrap;gap:10px 19px;margin-left:auto}
+#error{font-size:15px;color:#f3be8c}
+@media(max-width:1050px){main{grid-template-columns:minmax(0,1fr) 300px;gap:16px}.detail{display:block}figure{width:min(300px,100%);margin-top:20px}.timeline{gap:7px}#parts button{font-size:14px;padding:11px 10px;gap:5px}header{gap:17px}header nav{gap:5px 14px}}
+@media(max-width:850px){header{flex-wrap:wrap;gap:13px}header nav,footer nav{margin-left:0}main{display:block}.container{padding-top:10px}.detail{display:grid;gap:20px;grid-template-columns:minmax(0,1fr) 30%}aside{margin-top:25px}#parts button{font-size:16px;gap:15px}.timeline{gap:9px}figure{margin:0}.tag{font-size:16px}.change{padding:4px 6px}}
+@media(max-width:570px){.container{padding-inline:8px}.detail{display:block}.tag{font-size:15px}figure{width:100%;margin-top:20px}#mark{font-size:13px;max-width:35%;white-space:normal}.ticks{display:none}.timeline{justify-content:space-between}header nav{width:100%;font-size:14px}header h1{font-size:28px}.sub{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>极点</h1>
+<div class="tag">回风镇实机导览<span class="sub">0.12　·　@TIME@　·　游戏原声</span></div>
+<nav aria-label="本地资料"><a href="@TITLE@">单独打开录像</a><a href="../build/EXTREMUM/游玩说明.txt">游玩说明</a><a href="../build/极点-0.12-文案册.html">检索文案</a></nav>
+</header>
+<main>
+<section>
+<div class="film"><video id="movie" controls preload="metadata" playsinline poster="验收/0.12/实机/station_lit.png" src="@TITLE@">请用电脑上的视频播放器打开实机录像。</video></div>
+<p id="error" hidden>请保持本页和同目录的实机录像放在一起。也可以单独打开上方的录像文件。</p>
+<div class="timeline">
+<div id="mark">01　上任</div>
+<div class="ticks" id="ticks"></div>
+<button class="change" id="previous" disabled>上一段</button><button class="change" id="next">下一段</button>
+</div>
+<div class="detail">
+<div aria-live="polite"><h2 id="title"></h2><p id="lead"></p><p id="aside"></p></div>
+<figure><a id="shot" href="验收/0.12/交付版/town_water.png" target="_blank" rel="noopener"><img id="preview" alt=""><span id="open"></span></a></figure>
+</div>
+</section>
+<aside>
+<div class="heading"><h2>从哪儿看起</h2><span>点一段开始播放</span></div>
+<nav id="parts" aria-label="按章节播放"></nav>
+</aside>
+</main>
+<footer><p>前段从上任走到第一茬夏粮。最后三段转到第五年「一千个名额」选段，包含剧情。点缩略图能放大看数字。你调过人或改过电路，仓里的物资也会跟着变。</p>
+<nav><a href="验收/0.12/交付版/town_mine.png">联合煤场</a><a href="验收/0.12/交付版/town_coal.png">北站煤账</a><a href="验收/0.12/交付版/town_study.png">研究进度</a><a href="验收/0.12/交付版/town_districts.png">人口与人手</a></nav></footer>
+</div>
+<script type="application/json" id="chapters">@CHAPTERS@</script>
+<script>
+'use strict';
+const byId = name=>document.getElementById(name);
+const movie=byId('movie'), parts=byId('parts'), ticks=byId('ticks');
+const chapters=JSON.parse(byId('chapters').textContent);
+const entries=[],bars=[];
+const pad=v=>String(v).padStart(2,'0');
+let active=-1;
+function timeStamp(f){const t=Math.floor(f/30);return pad(Math.floor(t/60))+':'+pad(t%60)}
+function group(text){const node=document.createElement('div');node.className='group';node.textContent=text;parts.append(node)}
+function select(k){
+ if(k<0||k>=chapters.length||k===active)return;
+ active=k;
+ const c=chapters[k];
+ entries.forEach((b,i)=>{
+  b.setAttribute('aria-current',i===k?'true':'false');
+  bars[i].className=i<k?'past':i===k?'here':'';
+ });
+ byId('mark').textContent=pad(k+1)+' / '+pad(chapters.length)+'　'+c.section;
+ byId('title').textContent=c.title;
+ byId('lead').textContent=c.lead;
+ byId('aside').textContent=c.reading;
+ byId('open').textContent=c.button+'　↗';
+ byId('shot').href=c.shot;
+ byId('preview').src=c.shot;
+ byId('preview').alt=c.button;
+ byId('previous').disabled=k===0;
+ byId('next').disabled=k===chapters.length-1;
+}
+function jump(i,play=true){
+ if(i<0||i>=chapters.length)return;
+ select(i);
+ movie.currentTime=chapters[i].frame/30;
+ try{history.replaceState(null,'','#part-'+(i+1))}catch(e){/* Some offline viewers keep the original file URL. */}
+ if(play)movie.play().catch(()=>{});
+}
+chapters.forEach((c,i)=>{
+ if(i===0)group('第一年　·　从北站到农站');
+ if(i===12)group('第五年　·　含后续剧情');
+ let entry=document.createElement('button');
+ let t=document.createElement('span');t.textContent=timeStamp(c.frame);
+ let label=document.createElement('span');label.textContent=c.title;
+ entry.append(t,label);entry.onclick=()=>jump(i);parts.append(entry);entries.push(entry);
+ let bar=document.createElement('button');
+ bar.title=t.textContent+'  '+c.title;
+ bar.setAttribute('aria-label',bar.title);
+ bar.onclick=()=>jump(i);ticks.append(bar);bars.push(bar);
+});
+byId('next').onclick=()=>jump(active+1);
+byId('previous').onclick=()=>jump(active-1);
+function update(){const f=Math.floor(movie.currentTime*30+.05);let k=0;while(k+1<chapters.length&&chapters[k+1].frame<=f)k++;select(k)}
+movie.addEventListener('timeupdate',update);
+movie.addEventListener('seeked',update);
+movie.addEventListener('error',()=>{byId('error').hidden=false});
+function fromHash(){
+ const match=location.hash.match(/^#part-(\d+)$/);
+ let k=match?Number(match[1])-1:0;
+ if(k<0||k>=chapters.length)k=0;
+ select(k);if(k>0)movie.currentTime=chapters[k].frame/30;
+}
+fromHash();window.addEventListener('hashchange',fromHash);
+</script>
+</body>
+</html>

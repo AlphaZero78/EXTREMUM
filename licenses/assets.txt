@@ -1,0 +1,39 @@
+极点 / EXTREMUM
+
+Project-original game design, code, city meshes, scenery, event text, music and sound design. The rail valley, district network and story are original. The 3D town is rendered in Godot in real time. Event paintings, additional illustrated portraits and instrument materials were made for this project with OpenAI GPT-Image-2.6 Sunburst. The close-conversation medallions are renders of the original in-game meshes. No images, characters, voices or recordings from another game are included.
+
+The residents use original clothing, groom, animation and rendering. Their heads adapt the CC0 base head, macro targets and skin pigmentation from MakeHuman Community. Source data only. The MPFB application code is not included. Source revision 3dd4b202ab5c2f1ac47e391d89302e0258ca3803, plus the CC0 MakeHuman system asset pack.
+https://static.makehumancommunity.org/mpfb/faq/build_other_chargen.html
+https://github.com/makehumancommunity/mpfb2/blob/3dd4b202ab5c2f1ac47e391d89302e0258ca3803/LICENSE.md
+https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The original orchestral score uses instruments from Versilian Studios Chamber Orchestra 2 Community Edition (Sam Gossner / Versilian Studios LLC) under the CC0 1.0 Public Domain Dedication. Source revision 440300901dfe9275fd84e0b7763af1f8443ae62e.
+https://versilian-studios.com/vsco-community/
+https://github.com/sgossner/VSCO-2-CE
+https://creativecommons.org/publicdomain/zero/1.0/
+Other sound effects are synthesized specifically for this project.
+
+English voices / 英文人声
+All character performances are original, offline AI-generated speech. Script, sound direction, editing, room acoustics and mixing are specific to EXTREMUM. Only new synthetic voices were used as references. The English dialogue is an adaptation of the Chinese writing. No microphone, web connection, model weights or API key are needed to play.
+The following tools and models were used offline during production. They are not distributed in the game.
+Qwen3-TTS-12Hz-1.7B VoiceDesign and Base by the Qwen team
+https://github.com/QwenLM/Qwen3-TTS
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base
+Kokoro-82M by hexgrad, including original blends of synthetic voices
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/thewh1teagle/kokoro-onnx
+https://github.com/andimarafioti/faster-qwen3-tts
+Authoring checks and mouth timing used torchaudio wav2vec 2.0, CMUdict and faster-whisper.
+https://github.com/pytorch/audio
+https://github.com/cmusphinx/cmudict
+https://github.com/SYSTRAN/faster-whisper
+
+Godot Engine 4.6.3, MIT. See godot.txt and godot-components.txt for the engine and included components. Noto Sans SC and Noto Serif SC, SIL Open Font License 1.1. Full license texts accompany the game.
+Opening film / 序章
+The opening is an original piece of fiction. The orbital shot uses two texture sources credited to NASA Earth Observatory, Blue Marble Next Generation (January 2004) and Black Marble (2016, grayscale). Night lights use Suomi NPP VIIRS data. Processing credits include Joshua Stevens and Miguel Román. These textures were projected onto the globe and rendered with procedural clouds, atmosphere and lighting. NASA did not make or endorse this film or game.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+The writing in the physical register in this film uses hand-set lines rendered with the production computer's STXingkai font. Only the rendered frames are included. Film title lettering derives from Noto Serif SC, with the same font notices as the game. Score, synthetic narrator and sound effects use the credits above.
